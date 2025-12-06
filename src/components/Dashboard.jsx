@@ -1,5 +1,4 @@
 
-
 function Dashboard() {
   return (
     <div className="flex text-red items-center justify-center min-h-screen">
